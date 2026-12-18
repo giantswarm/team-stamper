@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/fluxcd/helm-controller/api v1.7.3
-	github.com/fluxcd/source-controller/api v1.10.0
+	github.com/fluxcd/source-controller/api v1.10.3
 	github.com/giantswarm/k8smetadata v0.26.0
 	github.com/go-logr/logr v1.4.4
 	github.com/onsi/ginkgo/v2 v2.38.0

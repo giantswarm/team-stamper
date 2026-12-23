@@ -1,14 +1,2 @@
-CVE-2026-63209 until=2026-11-08 # github.com/klauspost/compress@v1.18.0
-CVE-2026-37236 until=2026-10-31 # github.com/grpc-ecosystem/grpc-gateway/v2@v2.27.7
-CVE-2026-81870 until=2026-11-04 # go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.40.0
-CVE-2026-56855 until=2026-11-07 # golang.org/x/crypto@v0.55.0
-CVE-2026-78662 until=2026-11-07 # golang.org/x/crypto@v0.55.0
-CVE-2026-5160 until=2026-11-08 # github.com/yuin/goldmark@v1.4.13
-CVE-2026-78659 until=2026-11-11 # golang.org/x/net@v0.58.0
-CVE-2026-78660 until=2026-11-11 # golang.org/x/net@v0.58.0
-CVE-2026-78663 until=2026-11-11 # golang.org/x/net@v0.58.0
-CVE-2026-78669 until=2026-11-11 # golang.org/x/net@v0.58.0
-CVE-2026-97032 until=2026-11-11 # golang.org/x/net@v0.58.0
-CVE-2026-84303 until=2026-11-27 # google.golang.org/grpc@v1.82.1 since=2026-10-28
-CVE-2026-84304 until=2026-11-27 # google.golang.org/grpc@v1.82.1 since=2026-10-28
-CVE-2026-84445 until=2026-11-27 # google.golang.org/grpc@v1.82.1 since=2026-10-28
+CVE-2026-124275 until=2027-01-22 # k8s.io/client-go@v0.37.3 since=2026-12-23
+CVE-2026-126533 until=2027-01-22 # k8s.io/client-go@v0.37.3 since=2026-12-23
